@@ -15,7 +15,6 @@ const pages = {
   "Main.dc.html": { file: "inside.html", title: "Inside · The Common Ground" },
   "Bar.dc.html": { file: "bar.html", title: "The Bar · The Common Ground" },
   "Tables.dc.html": { file: "tables.html", title: "The Tables · The Common Ground" },
-  "Garden.dc.html": { file: "garden.html", title: "The Beer Garden · The Common Ground" },
   "Landlord.dc.html": { file: "landlord.html", title: "The Landlord · The Common Ground" }
 };
 const assets = {

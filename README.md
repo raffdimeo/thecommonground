@@ -19,12 +19,11 @@ It's a plain static site. There's no build step, and Vercel serves the files as 
 | `inside.html` | Inside the pub |
 | `bar.html` | The Bar |
 | `tables.html` | The Tables |
-| `garden.html` | The Beer Garden |
 | `landlord.html` | The Landlord |
 
 Each page keeps its markup in a `<template>` and its content in a small `Component` script at the bottom. `js/runtime.js` fills the template and redraws when something changes, such as a dropdown opening, with help from [morphdom](https://github.com/patrick-steele-idem/morphdom) (MIT).
 
-Most of the words live in the `Component` script of each page. The Bar's claims, the Tables' timelines and the Beer Garden's stories are all lists you can edit there.
+Most of the words live in the `Component` script of each page. The Bar's claims and the Tables' timelines are lists you can edit there.
 
 ## Running it locally
 
@@ -44,7 +43,7 @@ The pages started life on a design canvas. If you export the canvas's source fil
 node tools/build-from-canvas.mjs path/to/exported/project
 ```
 
-This overwrites the six HTML pages, so commit any hand edits first.
+This overwrites the HTML pages, so commit any hand edits first.
 
 ## Deploying
 
